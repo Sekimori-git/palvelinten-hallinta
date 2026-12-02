@@ -1,14 +1,24 @@
-Easy Web Server Manager (EWSM)
-Verkkopalvelimen helppo käyttöönotto ja ylläpito Ansiblella.
+# Easy Web Server Manager (EWSM)
 
-    Yritä laittaa keskeisimmät kohdat "taitoksen yläpuolelle", eli näkymään jo ennen skrollausta
-    Tavoitteena on, että lukija ymmärtää välittömästi ja yhdellä silmäyksellä projektin tarkoituksen (ruutukaappaus + kuvaus)
-    Tiedot
-        Projektin tarkoitus, mieluiten yhdellä lyhyellä virkkeellä. Eli mitä tämä tekee / mihin tätä käytetään / mitä hyötyä tästä on / business purpose.
-        Lisenssi. Saat valita, vapaista lisensseistä suosittelen GNU General Public License, version 3.
-        Ruutukaappaus lopputuloksesta
-        Oma nimesi ja mahdollinen kotisivun osoite (Saa toki käyttää myös nimimerkkiä)
-        Latauslinkki (Githubissa asennusohje voi toki olla myös 'git clone ...')
-        Käyttöönotto. Miten kuka tahansa sivulle tulija voi ilman muita ohjeita ajaa projektisi.
-        Voit kirjoittaa suomeksi tai englanniksi; usein ohjelmat dokumentoidaan englanniksi
+**Verkkopalvelimen helppo käyttöönotto ja ylläpito Ansiblella.**
 
+Tämän projektin tarkoitus oli helpottaa verkkosivujen käyttöönottoa ja ylläpitoa.
+
+Tämän playbookin avulla voit luoda tyhjälle VPS-palvelimelle Caddyn ja sivut, jotka näyttävät tekemäsi verkkosivun.
+
+## Tekijät ja lisenssi
+
+- Olli Keinänen
+- Tapio Mikkola
+
+Lisenssi: [GNU GPLv3](https://www.gnu.org/licenses/gpl-3.0.html)
+
+## Tiedostot ja hakemistorakenne
+
+<img width="255" height="420" alt="Hakemistorakenne" src="https://github.com/user-attachments/assets/b3c94daf-2848-43b3-bd0b-0cdd80c71878" />
+
+## Latauslinkki
+
+[Lataa Easy Web Server Manager (ZIP)](./ewsm.zip?raw=true)
+
+ZIP sisältää tarvittavat kansiot ja tiedostot playbookkien suorittamista varten.
