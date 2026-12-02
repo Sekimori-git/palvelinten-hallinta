@@ -50,10 +50,10 @@ Mikäli et tee mitään muutoksia käyttämiisi IP-osoitteisiin tai lisää uusi
 
 Nyt sinun pitäisi voida avata selaimessa käyttämäsi VPS:n IP-osoite tai oma domainisi. Sivuilla pitäisi näkyä tiedot, jotka lisäsit HTML-tiedostoon.
 
-## Huomioitavaa ja pieniä virheitä
+## Huomioitavaa ja tunnetut rajoitteet
 
 - Huom! Tämä playbook on tarkoitettu ajettavaksi puhtaalle palvelimelle jolla on vain Debian 13 asennettuna.
 - Usean palvelimen ympäristössä tavoittamaton palvelin voi keskeyttää UPDATE-ajon. Oletuskokoonpano on yhdelle VPS:lle, tämä todennäköisesti toimii kyllä usealle niin kauan kuin kaikki palvelimet ovat käynnissä silloin kun
   playbookin suorittaa. Mikäli jokin koneista on poissa päältä niin playbookin ajo katkeaa, kun tulee kyseisen palvelimen vuoro. Playbook jättää siis muut palvelimet jotka olisivat olleet vuorossa päivittämättä.
-- Lisenssi: [GNU GPLv3](LICENSE).
+
 
